@@ -1,0 +1,724 @@
+[
+  {
+    "file": "Data/batch02/team_photos/IMG_2730.HEIC",
+    "group": "g2730",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "STEAMM",
+      "location": "none"
+    },
+    "event_probability": 0.9723231152234337,
+    "predicted_event": true,
+    "actual": {
+      "title": "STEAMM Open",
+      "date": "2026-12-02",
+      "start_time": "11:00",
+      "location": "Electrical & Computer Engineering ECEB Room 3002",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": false,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.6666666666666666,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/team_photos/IMG_2731.HEIC",
+    "group": "g2731",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "Decemb",
+      "location": "none"
+    },
+    "event_probability": 0.557745095709578,
+    "predicted_event": true,
+    "actual": {
+      "title": "Fall Neurohack",
+      "date": "2026-12-05",
+      "start_time": "none",
+      "location": "none",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": true,
+      "location": true,
+      "free": true,
+      "all_five": false,
+      "eligible": false,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 1.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/team_photos/IMG_2734.HEIC",
+    "group": "g2734",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-09-14",
+      "start_time": "17:30",
+      "free": "none",
+      "title": "OHANN NEEM",
+      "location": "Levis 210"
+    },
+    "event_probability": 0.7317800254413478,
+    "predicted_event": true,
+    "actual": {
+      "title": "The End of the Research University?",
+      "date": "2026-09-14",
+      "start_time": "17:30",
+      "location": "Levis 210",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": true,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": true,
+      "title_f1": 0.0,
+      "location_f1": 1.0,
+      "gated_ready": true
+    }
+  },
+  {
+    "file": "Data/batch02/team_photos/IMG_2736.HEIC",
+    "group": "g2736",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-10",
+      "start_time": "14:00",
+      "free": "none",
+      "title": "FALL ‘26 GRADUATES",
+      "location": "Ath Floor Multipurpose i School Hub"
+    },
+    "event_probability": 0.9497033277596861,
+    "predicted_event": true,
+    "actual": {
+      "title": "iSchool Fall Graduates Reception",
+      "date": "2026-12-10",
+      "start_time": "14:00",
+      "location": "4th Floor Multipurpose iSchool Hub",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.5714285714285714,
+      "location_f1": 0.5454545454545454,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/team_photos/IMG_2738.HEIC",
+    "group": "g2738",
+    "kind": "multiple",
+    "prediction": {
+      "date": "none",
+      "start_time": "12:30",
+      "free": "none",
+      "title": "none",
+      "location": "Lincoln Hall 3057"
+    },
+    "event_probability": 0.4642073128532968,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/batch02/team_photos/IMG_2739.HEIC",
+    "group": "g2739",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "&s",
+      "location": "ROOM 22"
+    },
+    "event_probability": 0.269758399391679,
+    "predicted_event": false,
+    "actual": {
+      "title": "Palestine & Higher Education in the Last Three Years",
+      "date": "2026-11-11",
+      "start_time": "17:00",
+      "location": "College of Education Room 22",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": false,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.18181818181818182,
+      "location_f1": 0.5714285714285714,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2742.PNG",
+    "group": "g2742",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-14",
+      "start_time": "16:00",
+      "free": "none",
+      "title": "Co S WAP SV",
+      "location": "none"
+    },
+    "event_probability": 0.9173608096995547,
+    "predicted_event": true,
+    "actual": {
+      "title": "The Community Swap",
+      "date": "2026-12-14",
+      "start_time": "16:00",
+      "location": "Lincoln Square Mall Urbana",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2753.PNG",
+    "group": "g2753",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "MARKET BEFORE CHRISTMAS LOCAL",
+      "location": "none"
+    },
+    "event_probability": 0.35400163897241954,
+    "predicted_event": false,
+    "actual": {
+      "title": "Market Before Christmas",
+      "date": "2026-12-13",
+      "start_time": "12:00",
+      "location": "Welcome Back Lounge 2423 N Milwaukee Ave Chicago",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": false,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.8571428571428571,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2757.PNG",
+    "group": "g2757",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "15:00",
+      "free": "none",
+      "title": "~ Drinks and snacks provided Dec Commu ity 0",
+      "location": "Asian American Cultural Center (AACC)"
+    },
+    "event_probability": 0.7867595089709751,
+    "predicted_event": true,
+    "actual": {
+      "title": "Community Wellness Lounge",
+      "date": "2026-12-10",
+      "start_time": "15:00",
+      "location": "Asian American Cultural Center AACC 1210 W Nevada St Urbana IL",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.625,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2760.PNG",
+    "group": "g2760",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-19",
+      "start_time": "none",
+      "free": "none",
+      "title": "The COOP",
+      "location": "none"
+    },
+    "event_probability": 0.9778452278182167,
+    "predicted_event": true,
+    "actual": {
+      "title": "The Coop x Nomu",
+      "date": "2026-12-19",
+      "start_time": "12:00",
+      "location": "The Coop 1400 Massachusetts Ave Cambridge MA 02138",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": false,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.6666666666666666,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2764.PNG",
+    "group": "g2764",
+    "kind": "multiple",
+    "prediction": {
+      "date": "2027-01-23",
+      "start_time": "16:00",
+      "free": "none",
+      "title": "Latte Art Wor Kshop",
+      "location": "none"
+    },
+    "event_probability": 0.996629020617018,
+    "predicted_event": true
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2767.PNG",
+    "group": "g2767",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-13",
+      "start_time": "13:00",
+      "free": "none",
+      "title": "Today!",
+      "location": "none"
+    },
+    "event_probability": 0.9689974998353911,
+    "predicted_event": true,
+    "actual": {
+      "title": "Cutie Holiday Market",
+      "date": "2026-12-13",
+      "start_time": "13:00",
+      "location": "Stimson Green Mansion",
+      "free": "yes"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": false,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2772.PNG",
+    "group": "g2772",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "areal FERMENTATIO",
+      "location": "none"
+    },
+    "event_probability": 0.8425629621347804,
+    "predicted_event": true,
+    "actual": {
+      "title": "Last Minute Market",
+      "date": "2026-12-20",
+      "start_time": "13:00",
+      "location": "Velum Fermentation",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": false,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2788.PNG",
+    "group": "g2788",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-04",
+      "start_time": "none",
+      "free": "none",
+      "title": "LAST FALL SEMESTER",
+      "location": "none"
+    },
+    "event_probability": 0.8629343539840781,
+    "predicted_event": true,
+    "actual": {
+      "title": "Last Fall Semester Compost Collection",
+      "date": "2026-12-04",
+      "start_time": "none",
+      "location": "none",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": true,
+      "free": true,
+      "all_five": false,
+      "eligible": false,
+      "ready": false,
+      "title_f1": 0.75,
+      "location_f1": 1.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2794.PNG",
+    "group": "g2794",
+    "kind": "event",
+    "prediction": {
+      "date": "2027-01-14",
+      "start_time": "13:00",
+      "free": "none",
+      "title": "VOLUNTEER ih MWD",
+      "location": "none"
+    },
+    "event_probability": 0.8611919303237576,
+    "predicted_event": true,
+    "actual": {
+      "title": "Volunteer With MWD",
+      "date": "2027-01-14",
+      "start_time": "13:00",
+      "location": "Cradles to Crayons 2500 W Bradley Pl Chicago IL 60641",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.6666666666666666,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2795.PNG",
+    "group": "g2795",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-16",
+      "start_time": "12:00",
+      "free": "none",
+      "title": "Wrree Stuff F or Exam Season:",
+      "location": "&"
+    },
+    "event_probability": 0.9495776267392152,
+    "predicted_event": true,
+    "actual": {
+      "title": "Free Stuff For Exam Season",
+      "date": "2026-12-16",
+      "start_time": "12:00",
+      "location": "COM 113 Study Room",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.5454545454545454,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2797.PNG",
+    "group": "g2797",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "15:00",
+      "free": "none",
+      "title": "ket maf",
+      "location": "none"
+    },
+    "event_probability": 0.9585436005752394,
+    "predicted_event": true,
+    "actual": {
+      "title": "Souq Market",
+      "date": "2026-12-13",
+      "start_time": "15:00",
+      "location": "Qamaria Albany Park 4728 N Kedzie Ave Chicago IL 60625",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2802.PNG",
+    "group": "g2802",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-10",
+      "start_time": "13:00",
+      "free": "none",
+      "title": "Campus Mall MAKE YOUR OWN snac",
+      "location": "none"
+    },
+    "event_probability": 0.9386816136283663,
+    "predicted_event": true,
+    "actual": {
+      "title": "Make Your Own Study Snack Packs",
+      "date": "2026-12-10",
+      "start_time": "13:00",
+      "location": "353 East Campus Mall",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.5,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2811.PNG",
+    "group": "g2811",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "16:00",
+      "free": "none",
+      "title": "“a acmsa 2 GOODIE BAG",
+      "location": "@v HALLWAY 417"
+    },
+    "event_probability": 0.8321953890255194,
+    "predicted_event": true,
+    "actual": {
+      "title": "ACMSA Goodie Bag",
+      "date": "2026-11-30",
+      "start_time": "13:00",
+      "location": "BV Hallway",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": false,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.75,
+      "location_f1": 0.4,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2812.PNG",
+    "group": "g2812",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-15",
+      "start_time": "19:00",
+      "free": "none",
+      "title": "K BOOK AND COOKIE SWAP *",
+      "location": "none"
+    },
+    "event_probability": 0.9964273537706827,
+    "predicted_event": true,
+    "actual": {
+      "title": "Book and Cookie Swap",
+      "date": "2026-12-15",
+      "start_time": "19:00",
+      "location": "Off Color Mousetrap 1460 N Kingsbury",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.8888888888888888,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2818.PNG",
+    "group": "g2818",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-11-07",
+      "start_time": "19:00",
+      "free": "none",
+      "title": "JOH “adi WEEKEND Eg SATURDAY",
+      "location": "ILLINI UNION"
+    },
+    "event_probability": 0.9001105331901067,
+    "predicted_event": true,
+    "actual": {
+      "title": "John Cassidy",
+      "date": "2026-11-07",
+      "start_time": "19:00",
+      "location": "Illini Union I-Rooms",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.6666666666666666,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2827.PNG",
+    "group": "g2827",
+    "kind": "other",
+    "prediction": {
+      "date": "2026-12-12",
+      "start_time": "14:00",
+      "free": "none",
+      "title": "VENDORS WANTED",
+      "location": "none"
+    },
+    "event_probability": 0.9952733830523082,
+    "predicted_event": true
+  },
+  {
+    "file": "Data/batch02/internet/IMG_2828.PNG",
+    "group": "g2828",
+    "kind": "event",
+    "prediction": {
+      "date": "none",
+      "start_time": "14:00",
+      "free": "none",
+      "title": "S",
+      "location": "none"
+    },
+    "event_probability": 0.9475640443344279,
+    "predicted_event": true,
+    "actual": {
+      "title": "Block Printing Workshop",
+      "date": "2026-12-18",
+      "start_time": "14:00",
+      "location": "The Resource Exchange 1800 N American St",
+      "free": "no"
+    },
+    "scores": {
+      "title": false,
+      "date": false,
+      "start_time": true,
+      "location": false,
+      "free": false,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  }
+]

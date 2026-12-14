@@ -1,0 +1,304 @@
+[
+  {
+    "file": "Data/IMG_2658.HEIC",
+    "group": "g2658",
+    "kind": "other",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "This research is conducted",
+      "location": "none"
+    },
+    "event_probability": 0.010635586023237576,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2665.HEIC",
+    "group": "g2665",
+    "kind": "event",
+    "prediction": {
+      "date": "2027-02-08",
+      "start_time": "none",
+      "free": "none",
+      "title": "CHAMPIONSHIP",
+      "location": "your findings and trends in the"
+    },
+    "event_probability": 0.6565374964387963,
+    "predicted_event": true,
+    "actual": {
+      "title": "2027 Data Viz Championship",
+      "date": "2027-02-08",
+      "start_time": "none",
+      "location": "none",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": false,
+      "ready": false,
+      "title_f1": 0.4,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2673.HEIC",
+    "group": "g2673",
+    "kind": "recurring",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "thought and society.",
+      "location": "Room 236 Wohlers Hall Room 236 Wohlers Hall"
+    },
+    "event_probability": 0.0208075068797897,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2678.HEIC",
+    "group": "g2678",
+    "kind": "multiple",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "DTX COURSES",
+      "location": "none"
+    },
+    "event_probability": 0.5868090450871679,
+    "predicted_event": true
+  },
+  {
+    "file": "Data/IMG_2680.HEIC",
+    "group": "g2680",
+    "kind": "other",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "TOYS FOR TOTS",
+      "location": "none"
+    },
+    "event_probability": 0.18410336763725382,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2689.HEIC",
+    "group": "g2689",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-03",
+      "start_time": "17:00",
+      "free": "none",
+      "title": "none",
+      "location": "Information Science Building, 501 E Daniel"
+    },
+    "event_probability": 0.9431985910712843,
+    "predicted_event": true,
+    "actual": {
+      "title": "2026 Game Studies and Design Showcase Keynote",
+      "date": "2026-12-03",
+      "start_time": "17:00",
+      "location": "Information Science Building 501 E Daniel Street Room 126",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.8,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2697.PNG",
+    "group": "g2697",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-03",
+      "start_time": "15:00",
+      "free": "none",
+      "title": "ANIMAL AMBASSADORS VISIT GRAINGER LIBRARY ~",
+      "location": "2026 Room 233/235"
+    },
+    "event_probability": 0.8809310571512171,
+    "predicted_event": true,
+    "actual": {
+      "title": "Animal Ambassadors Visit Grainger Library",
+      "date": "2026-12-03",
+      "start_time": "15:00",
+      "location": "Grainger Library Room 233/235",
+      "free": "none"
+    },
+    "scores": {
+      "title": true,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 1.0,
+      "location_f1": 0.6666666666666666,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2704.PNG",
+    "group": "g2704",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-06",
+      "start_time": "18:30",
+      "free": "none",
+      "title": "none",
+      "location": "none"
+    },
+    "event_probability": 0.9944435407224226,
+    "predicted_event": true,
+    "actual": {
+      "title": "Arabsgiving Potluck",
+      "date": "2026-12-06",
+      "start_time": "18:30",
+      "location": "Hub Penthouse 812 S 6th St Champaign IL",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2709.PNG",
+    "group": "g2709",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-04",
+      "start_time": "11:00",
+      "free": "none",
+      "title": "DANANA BREAD FUNDRAISER",
+      "location": "a ILLINI UNION, SOUTH sel"
+    },
+    "event_probability": 0.9044560607775209,
+    "predicted_event": true,
+    "actual": {
+      "title": "Hot Cocoa & Banana Bread Fundraiser",
+      "date": "2026-12-04",
+      "start_time": "11:00",
+      "location": "Illini Union South Entrance",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.4444444444444444,
+      "location_f1": 0.6666666666666666,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2713.PNG",
+    "group": "g2713",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-10",
+      "start_time": "09:00",
+      "free": "none",
+      "title": "Waffles on Reading Day",
+      "location": "Link Gallery"
+    },
+    "event_probability": 0.5112330827606765,
+    "predicted_event": true,
+    "actual": {
+      "title": "Waffles on Reading Day",
+      "date": "2026-12-10",
+      "start_time": "09:00",
+      "location": "Link Gallery",
+      "free": "none"
+    },
+    "scores": {
+      "title": true,
+      "date": true,
+      "start_time": true,
+      "location": true,
+      "free": true,
+      "all_five": true,
+      "eligible": true,
+      "ready": true,
+      "title_f1": 1.0,
+      "location_f1": 1.0,
+      "gated_ready": true
+    }
+  },
+  {
+    "file": "Data/IMG_2718.HEIC",
+    "group": "g2718",
+    "kind": "recurring",
+    "prediction": {
+      "date": "none",
+      "start_time": "14:00",
+      "free": "none",
+      "title": "[ Intro to Social & immersive Media",
+      "location": "Mon. & Wed."
+    },
+    "event_probability": 0.4969175934979426,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2723.HEIC",
+    "group": "g2723",
+    "kind": "multiple",
+    "prediction": {
+      "date": "2026-12-10",
+      "start_time": "12:00",
+      "free": "none",
+      "title": "EXPLORE THE PROGRAM",
+      "location": "Human-centered systems design & development"
+    },
+    "event_probability": 0.41457013127568887,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2727.HEIC",
+    "group": "g2727",
+    "kind": "recurring",
+    "prediction": {
+      "date": "none",
+      "start_time": "14:00",
+      "free": "none",
+      "title": "IMPROV FOR GAMES",
+      "location": "123 ENGLISH BUILDING"
+    },
+    "event_probability": 0.1725427907789873,
+    "predicted_event": false
+  }
+]

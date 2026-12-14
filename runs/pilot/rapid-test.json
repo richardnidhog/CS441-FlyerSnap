@@ -1,0 +1,386 @@
+[
+  {
+    "file": "Data/IMG_2657.HEIC",
+    "group": "g2657",
+    "kind": "other",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "Learn Acoustic,Electric or Classical Guitar Beginning,lntermediate,and",
+      "location": "none"
+    },
+    "event_probability": 0.10594567545670258,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2660.HEIC",
+    "group": "g2660",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-03",
+      "start_time": "18:00",
+      "free": "none",
+      "title": "FINDING YOUR PEOPLE",
+      "location": "AVIRTUAL"
+    },
+    "event_probability": 0.9333901219026524,
+    "predicted_event": true,
+    "actual": {
+      "title": "Finding Your People",
+      "date": "2026-12-03",
+      "start_time": "18:00",
+      "location": "Virtual",
+      "free": "none"
+    },
+    "scores": {
+      "title": true,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 1.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2661.HEIC",
+    "group": "g2661",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-03",
+      "start_time": "16:30",
+      "free": "none",
+      "title": "Documentary Discussion",
+      "location": "CLINE CENTER"
+    },
+    "event_probability": 0.9901795552464087,
+    "predicted_event": true,
+    "actual": {
+      "title": "Documentary Discussion",
+      "date": "2026-12-03",
+      "start_time": "16:30",
+      "location": "Zoom & Rm 216 University YMCA",
+      "free": "none"
+    },
+    "scores": {
+      "title": true,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 1.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2667.HEIC",
+    "group": "g2667",
+    "kind": "multiple",
+    "prediction": {
+      "date": "none",
+      "start_time": "15:00",
+      "free": "none",
+      "title": "FASKON ET N RK",
+      "location": "SIEBELCENTER FORDESIC"
+    },
+    "event_probability": 0.30509091482235146,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2670.HEIC",
+    "group": "g2670",
+    "kind": "recurring",
+    "prediction": {
+      "date": "none",
+      "start_time": "12:00",
+      "free": "none",
+      "title": "History of Judaism",
+      "location": "none"
+    },
+    "event_probability": 0.27029419940358385,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2676.HEIC",
+    "group": "g2661",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-03",
+      "start_time": "16:30",
+      "free": "none",
+      "title": "ejp",
+      "location": "CLINE CENTER"
+    },
+    "event_probability": 0.9706833403482987,
+    "predicted_event": true,
+    "actual": {
+      "title": "Documentary Discussion",
+      "date": "2026-12-03",
+      "start_time": "16:30",
+      "location": "Zoom & Rm 216 University YMCA",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2677.HEIC",
+    "group": "g2667",
+    "kind": "multiple",
+    "prediction": {
+      "date": "none",
+      "start_time": "12:50",
+      "free": "none",
+      "title": "THE FASHION N NETV",
+      "location": "SIEBEL CENTER FORDESIGN"
+    },
+    "event_probability": 0.2835412792585115,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2682.HEIC",
+    "group": "g2682",
+    "kind": "other",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "Ukrainian Studies",
+      "location": "Eurasian Center"
+    },
+    "event_probability": 0.1619883785022089,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2687.HEIC",
+    "group": "g2687",
+    "kind": "recurring",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "Department of Religion JEWISH AMERICAS",
+      "location": "none"
+    },
+    "event_probability": 0.06598722372506757,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2690.HEIC",
+    "group": "g2690",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-11-05",
+      "start_time": "20:00",
+      "free": "none",
+      "title": "Ink Shower Contemporary",
+      "location": "MUSEUM"
+    },
+    "event_probability": 0.6807980609106993,
+    "predicted_event": true,
+    "actual": {
+      "title": "Ink Shower",
+      "date": "2026-11-05",
+      "start_time": "none",
+      "location": "Krannert Art Museum",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": false,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": false,
+      "ready": false,
+      "title_f1": 0.8,
+      "location_f1": 0.5,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2695.PNG",
+    "group": "g2695",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-10",
+      "start_time": "17:00",
+      "free": "none",
+      "title": "WINTER Wonderland",
+      "location": "INTHEHLLCLOUNGE"
+    },
+    "event_probability": 0.7810753170120728,
+    "predicted_event": true,
+    "actual": {
+      "title": "Winter Wonderland",
+      "date": "2026-12-10",
+      "start_time": "17:00",
+      "location": "HLLC Lounge",
+      "free": "none"
+    },
+    "scores": {
+      "title": true,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 1.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2703.PNG",
+    "group": "g2703",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-17",
+      "start_time": "19:00",
+      "free": "none",
+      "title": "Chambana Bards vibes cozy",
+      "location": "THE SCRATCHING"
+    },
+    "event_probability": 0.8878177899410977,
+    "predicted_event": true,
+    "actual": {
+      "title": "Chambana Bards",
+      "date": "2026-12-17",
+      "start_time": "19:00",
+      "location": "The Scratching Post CU",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.6666666666666666,
+      "location_f1": 0.6666666666666666,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2707.PNG",
+    "group": "g2707",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-04",
+      "start_time": "19:30",
+      "free": "none",
+      "title": "TCSA FRAGRANCE POUCHES MINT",
+      "location": "CAMPUSCENTER RO0M#162"
+    },
+    "event_probability": 0.8665759456957813,
+    "predicted_event": true,
+    "actual": {
+      "title": "Fragrance Pouches",
+      "date": "2026-12-04",
+      "start_time": "19:30",
+      "location": "Campus Center Room 162",
+      "free": "none"
+    },
+    "scores": {
+      "title": false,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": true,
+      "ready": false,
+      "title_f1": 0.6666666666666666,
+      "location_f1": 0.2857142857142857,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2711.PNG",
+    "group": "g2711",
+    "kind": "event",
+    "prediction": {
+      "date": "2026-12-07",
+      "start_time": "18:00",
+      "free": "none",
+      "title": "STUDY NIGHT",
+      "location": "SEEDSCOFFEE"
+    },
+    "event_probability": 0.5599625898711377,
+    "predicted_event": true,
+    "actual": {
+      "title": "Study Night",
+      "date": "2026-12-07",
+      "start_time": "18:00",
+      "location": "none",
+      "free": "none"
+    },
+    "scores": {
+      "title": true,
+      "date": true,
+      "start_time": true,
+      "location": false,
+      "free": true,
+      "all_five": false,
+      "eligible": false,
+      "ready": false,
+      "title_f1": 1.0,
+      "location_f1": 0.0,
+      "gated_ready": false
+    }
+  },
+  {
+    "file": "Data/IMG_2722.HEIC",
+    "group": "g2722",
+    "kind": "other",
+    "prediction": {
+      "date": "none",
+      "start_time": "none",
+      "free": "none",
+      "title": "Trans Media RESEARCHSTUDY",
+      "location": "none"
+    },
+    "event_probability": 0.06343605664914068,
+    "predicted_event": false
+  },
+  {
+    "file": "Data/IMG_2729.HEIC",
+    "group": "g2729",
+    "kind": "recurring",
+    "prediction": {
+      "date": "none",
+      "start_time": "13:00",
+      "free": "none",
+      "title": "Curious about writing?",
+      "location": "none"
+    },
+    "event_probability": 0.5322909910175563,
+    "predicted_event": true
+  }
+]

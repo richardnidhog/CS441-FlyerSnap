@@ -1,0 +1,7 @@
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+# Keep the archived files byte-identical to the pilot manifest.
+runs/pilot/** -text

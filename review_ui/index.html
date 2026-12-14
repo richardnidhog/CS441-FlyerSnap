@@ -1,0 +1,165 @@
+<!--
+  FlyerSnap review page, served by review.py at http://127.0.0.1:4410/.
+  Plain HTML, CSS and JavaScript with no build step. The page has four
+  sections (home, busy, review, done) and review.js shows one at a time.
+  calendar.js loads first because review.js uses its flyerCalendar global.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlyerSnap · Review a flyer</title>
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/review.css">
+<script defer src="/calendar.js"></script>
+<script defer src="/review.js"></script>
+</head>
+<body>
+<!-- Icon sprite. Each <symbol> is drawn elsewhere with <svg><use href="#id"/></svg>, so icons inherit text colour. -->
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1-1.5 2.4m0 2.8v.2"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="restoreIcon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6"/></symbol>
+  <symbol id="picture" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m4 18 5-5 4 4 3-3 5 5"/></symbol>
+  <symbol id="lines" viewBox="0 0 24 24"><path d="M4 5h16M4 10h12M4 15h16M4 20h8"/></symbol>
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v5m8-5v5"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></symbol>
+</svg>
+<!-- Header: brand, a "Runs locally" badge (hidden in online mode) and the help button. -->
+<header><div class="wrap bar">
+  <div class="brand"><img src="/mark.svg" alt="" width="37" height="37">FlyerSnap</div>
+  <div class="tools"><span class="local"><i></i>Runs locally</span>
+    <button id="helpButton" class="plain"><svg><use href="#help"/></svg>How it works</button>
+  </div>
+</div></header>
+<main class="wrap">
+  <!-- 1. Home: choose the extraction method, then upload, drop or try the sample. -->
+  <section id="home" class="home">
+    <div class="intro">
+      <h1 tabindex="-1">Turn a flyer into<br><span>event details.</span></h1>
+      <p class="lead">Upload a flyer to extract the title, date, start time and venue. Check the details before you confirm.</p>
+      <!-- Local OCR keeps the image on this computer; OpenAI vision is opt-in and shows a privacy notice. -->
+      <div class="field"><label for="mode">Extraction method</label>
+        <select id="mode" autocomplete="off"><option value="ocr">Local OCR · On this computer</option><option value="vlm">OpenAI vision · Online</option></select>
+        <small id="privacy" hidden>Choosing a flyer or sample sends the image to OpenAI. API charges apply. Only share images you have permission to send.</small>
+      </div>
+      <!-- Drop zone. The hidden file input is opened by the Choose image button. -->
+      <div class="drop" id="drop">
+        <svg class="upload-icon"><use href="#upload"/></svg>
+        <strong>Drop a flyer here</strong>
+        <span>JPG, PNG, HEIC or WebP · Up to 20 MB</span>
+        <button id="pick" class="primary">Choose image <svg><use href="#arrow"/></svg></button>
+        <input type="file" id="file" accept="image/png,image/jpeg,image/heic,image/heif,image/webp,.heic,.heif" hidden>
+      </div>
+      <!-- Upload and scan errors appear here and are announced by screen readers. -->
+      <p id="error" class="warning" role="alert" hidden></p>
+    </div>
+    <!-- Decorative poster stack. The front poster (sample.svg) is also the sample flyer that gets scanned. -->
+    <div class="art">
+      <div class="posters" aria-hidden="true">
+        <div class="poster rear"></div><div class="poster mid"></div>
+        <img class="poster front" src="/sample.svg" alt="">
+        <div class="tape"></div>
+        <svg class="sparkles" viewBox="0 0 500 500">
+          <path d="M54 64Q86 65 89 28Q92 63 120 64Q91 66 89 98Q86 67 54 64ZM393 442Q428 441 429 408Q432 438 465 442Q434 444 429 482Q427 447 393 442Z" fill="#ff784e"/>
+          <path d="M402 38l12-24m5 38 28-14m-22 34 25 4M49 382l-28 9m38 9-24 19m44-8-14 26" fill="none" stroke="#172454" stroke-linecap="round" stroke-width="5"/>
+        </svg>
+      </div>
+      <button id="sample" class="plain sample">Try the sample flyer <svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+  <!-- 2. Busy: shown while the server reads the flyer. Cancel aborts the request. -->
+  <section id="busy" class="center" hidden>
+    <div class="loading"><img src="/mark.svg" width="58" height="58" alt=""></div>
+    <h2 tabindex="-1">Reading your flyer…</h2>
+    <p id="busyName"></p><button class="plain cancel">Cancel scan</button>
+  </section>
+  <!-- 3. Review: flyer and OCR evidence on the left, editable event details on the right. -->
+  <section id="review" hidden>
+    <div class="title-row"><h1 tabindex="-1">Review event</h1><button class="plain cancel">Cancel</button></div>
+    <div class="workspace">
+      <!-- Source panel: switch between the flyer image and the detected text. -->
+      <section class="panel source" aria-label="Flyer and supporting text">
+        <div class="tabs">
+          <button id="flyerTab" aria-pressed="true"><svg><use href="#picture"/></svg>Flyer</button>
+          <button id="textTab" aria-pressed="false"><svg><use href="#lines"/></svg>Detected text</button>
+          <div id="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="plus" aria-label="Zoom in">+</button></div>
+        </div>
+        <!-- Zoomable flyer preview. #highlight outlines the OCR line the user selects. -->
+        <div id="viewport" tabindex="0" aria-label="Scrollable flyer preview">
+          <div id="pictureBox"><img id="preview" alt="Uploaded flyer"><div id="highlight" hidden></div></div>
+        </div>
+        <!-- Detected text from either OCR engine. Selecting a line jumps to it on the flyer. -->
+        <div id="transcript" hidden>
+          <div class="engine"><label for="engine">Text source</label><select id="engine"><option value="rapid">RapidOCR</option><option value="tess">Tesseract</option></select></div>
+          <p>Select a line to locate it on the flyer.</p><div id="ocr"></div>
+        </div>
+        <!-- File name and which extraction method produced the suggestions. -->
+        <div class="caption"><span id="filename"></span><span id="photoDate"></span></div>
+      </section>
+      <!-- Details form. Input IDs match the field names in the server's prediction. -->
+      <form class="panel fields" id="eventForm" autocomplete="off">
+        <div class="row"><h2>Event details</h2><button type="button" id="restore" class="plain"><svg><use href="#restoreIcon"/></svg>Reset</button></div>
+        <p class="muted" id="guide">Compare each field with the flyer.</p>
+        <!-- Scope warning for flyers that may not be exactly one event; needs a tick before confirming. -->
+        <div class="warning" id="scope" hidden>
+          <strong id="scopeTitle"></strong><p id="reason"></p>
+          <label id="overrideRow"><input id="override" type="checkbox">I checked that the details describe one event.</label>
+        </div>
+        <!-- Title is the only field that must be filled. -->
+        <div class="field"><label for="title">Event title</label><input id="title" placeholder="Enter the event title" required maxlength="500"></div>
+        <div class="dates">
+          <div class="field"><label for="date">Date</label><input id="date" type="date"></div>
+          <div class="field"><label for="start_time">Start time</label><input id="start_time" type="time"></div>
+        </div>
+        <div class="field"><label for="location">Venue</label><input id="location" maxlength="500" placeholder="Building, room or online location"></div>
+        <!-- Admission description is only shown for OpenAI vision scans. -->
+        <div class="field" id="admissionRow" hidden><label for="admission_description">Admission description (optional)</label><input id="admission_description" maxlength="500"></div>
+        <!-- Review hints written by checkFields(): missing fields, inferred year, suspicious venue. -->
+        <p id="hints" class="advice" aria-live="polite"></p>
+        <!-- Shown when date, start time or venue is empty; ticking it allows confirming anyway. -->
+        <label class="ack" id="incompleteRow" hidden><input type="checkbox" id="incomplete">Keep the missing details blank for now.</label>
+        <div class="actions"><button type="button" id="clear" class="plain">Clear fields</button>
+          <button class="primary" type="submit">Confirm details <svg><use href="#check"/></svg></button></div>
+      </form>
+    </div>
+  </section>
+  <!-- 4. Done: confirmed summary, copy to clipboard and calendar export. -->
+  <section id="done" class="center" hidden>
+    <div class="success"><svg><use href="#check"/></svg></div>
+    <h2 tabindex="-1">Details confirmed</h2>
+    <p>Copy the details or download a file to import into your calendar.</p>
+    <div class="panel result"><h3 id="finalTitle"></h3><dl id="summary"></dl>
+      <div class="row"><button class="plain" id="edit">Edit again</button><button class="plain" id="copyButton"><svg><use href="#copy"/></svg>Copy details</button></div>
+      <p id="copied" role="status"></p>
+      <!-- Calendar export: blocked until the record is complete, then zone, occurrence and confirmation. -->
+      <div class="export">
+        <h3>Calendar export</h3>
+        <p id="blocked" class="warning">Edit the details to add the event title, date, start time and venue before exporting.</p>
+        <div id="options" hidden>
+          <div class="field"><label for="zone">Time zone at the venue</label>
+            <select id="zone"><option value="">Choose a time zone</option></select></div>
+          <!-- Only shown when a fall-back clock change makes the start time happen twice. -->
+          <div class="field" id="repeat" hidden><label for="occurrence">This time occurs twice. Choose a start.</label><select id="occurrence"></select></div>
+          <p id="clockHint" role="status"></p>
+          <label class="ack"><input type="checkbox" id="verified" disabled>I confirm the event, venue, date, start time and time zone.</label>
+          <button class="primary" id="download" disabled><svg><use href="#calendar"/></svg>Download .ics</button>
+        </div>
+      </div>
+    </div>
+    <button class="plain cancel">Review another flyer <svg><use href="#arrow"/></svg></button>
+  </section>
+</main>
+<!-- "How it works" dialog, opened by the help button in the header. -->
+<dialog id="info" aria-labelledby="infoTitle">
+  <h2 id="infoTitle">How it works</h2>
+  <ol><li>Local OCR keeps images on this computer. OpenAI vision sends the image to OpenAI and can also suggest admission details. Dates use the current local clock. Check inferred years carefully.</li>
+    <li>Compare the suggested details with the flyer. Use <b>Detected text</b> to locate a line, or zoom in to read a room number.</li>
+    <li>Check that the details belong to one event. Correct any mistakes, then confirm and copy your review.</li></ol>
+  <p>For calendar export, confirm the venue’s time zone and download the .ics file. Open it in your calendar to import the event. Refreshing or cancelling clears the review. Downloads and clipboard copies remain.</p>
+  <form method="dialog"><button class="primary">Got it</button></form>
+</dialog>
+</body></html>

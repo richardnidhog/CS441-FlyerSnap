@@ -1,0 +1,43 @@
+{
+  "selected_on_validation": "rapid",
+  "tess": {
+    "title": 4,
+    "date": 6,
+    "start_time": 6,
+    "location": 1,
+    "free": 8,
+    "all_five": 0,
+    "eligible": 6,
+    "ready": 1,
+    "title_f1": 5.4523809523809526,
+    "location_f1": 3.9000000000000004,
+    "gated_ready": 1,
+    "events": 8,
+    "scope": {
+      "tp": 7,
+      "tn": 6,
+      "fp": 2,
+      "fn": 1
+    }
+  },
+  "rapid": {
+    "title": 4,
+    "date": 8,
+    "start_time": 7,
+    "location": 0,
+    "free": 8,
+    "all_five": 0,
+    "eligible": 6,
+    "ready": 0,
+    "title_f1": 6.133333333333333,
+    "location_f1": 1.4523809523809523,
+    "gated_ready": 0,
+    "events": 8,
+    "scope": {
+      "tp": 8,
+      "tn": 7,
+      "fp": 1,
+      "fn": 0
+    }
+  }
+}

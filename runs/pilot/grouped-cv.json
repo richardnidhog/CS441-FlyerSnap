@@ -1,0 +1,1084 @@
+[
+  {
+    "counts": {
+      "title": 1,
+      "date": 2,
+      "start_time": 3,
+      "location": 2,
+      "free": 4,
+      "all_five": 0,
+      "eligible": 4,
+      "ready": 0,
+      "title_f1": 2.0,
+      "location_f1": 2.0,
+      "gated_ready": 0,
+      "events": 4,
+      "scope": {
+        "tp": 2,
+        "tn": 4,
+        "fp": 1,
+        "fn": 2
+      }
+    },
+    "predictions": [
+      {
+        "file": "Data/IMG_2683.HEIC",
+        "group": "g2683",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "15:30",
+          "free": "none",
+          "title": "none",
+          "location": "1057 Lincoln Hall"
+        },
+        "event_probability": 0.014791046264658025,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2700.PNG",
+        "group": "g2700",
+        "kind": "event",
+        "prediction": {
+          "date": "none",
+          "start_time": "17:00",
+          "free": "none",
+          "title": "Thanksgiving Workshop",
+          "location": "Everitt Laboratory 1302"
+        },
+        "event_probability": 0.26061605210850103,
+        "predicted_event": false,
+        "actual": {
+          "title": "Thanksgiving Workshop",
+          "date": "2026-11-18",
+          "start_time": "17:00",
+          "location": "Everitt Laboratory 1302",
+          "free": "none"
+        },
+        "scores": {
+          "title": true,
+          "date": false,
+          "start_time": true,
+          "location": true,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 1.0,
+          "location_f1": 1.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2705.PNG",
+        "group": "g2705",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-06",
+          "start_time": "11:00",
+          "free": "none",
+          "title": "ILLINIUTSAV STUDENTPERFORMANCES",
+          "location": "ILLINIUNIONCOURTYARDCAFE"
+        },
+        "event_probability": 0.8844147476315755,
+        "predicted_event": true,
+        "actual": {
+          "title": "Illini Utsav Student Performances",
+          "date": "2026-12-06",
+          "start_time": "11:00",
+          "location": "Illini Union Courtyard Cafe",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 0.0,
+          "location_f1": 0.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2706.PNG",
+        "group": "g2706",
+        "kind": "event",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "mysTERy",
+          "location": "141 Wohlers Hall"
+        },
+        "event_probability": 0.026962760540012867,
+        "predicted_event": false,
+        "actual": {
+          "title": "Murder Mystery 2",
+          "date": "2026-12-02",
+          "start_time": "19:30",
+          "location": "141 Wohlers Hall",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": false,
+          "start_time": false,
+          "location": true,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 0.5,
+          "location_f1": 1.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2710.PNG",
+        "group": "g2710",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-05",
+          "start_time": "12:00",
+          "free": "none",
+          "title": "Ponyo",
+          "location": "none"
+        },
+        "event_probability": 0.8939372476547222,
+        "predicted_event": true,
+        "actual": {
+          "title": "Ponyo Movie + Ramen",
+          "date": "2026-12-05",
+          "start_time": "12:00",
+          "location": "AACC",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 0.5,
+          "location_f1": 0.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2716.HEIC",
+        "group": "g2716",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "14:00",
+          "free": "none",
+          "title": "GENDER IN GAMING",
+          "location": "GSD 204"
+        },
+        "event_probability": 0.047592695773186554,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2717.HEIC",
+        "group": "g2683",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "15:30",
+          "free": "none",
+          "title": "Grassroots Computing",
+          "location": "1057 Lincoln Hall"
+        },
+        "event_probability": 0.01789942461608253,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2720.HEIC",
+        "group": "g2720",
+        "kind": "other",
+        "prediction": {
+          "date": "none",
+          "start_time": "23:59",
+          "free": "none",
+          "title": "none",
+          "location": "IILLINOIS"
+        },
+        "event_probability": 0.6199725152464513,
+        "predicted_event": true
+      },
+      {
+        "file": "Data/IMG_2724.HEIC",
+        "group": "g2724",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "14:00",
+          "free": "none",
+          "title": "INFO 416 MAKERSPACESTUDIO: GAMEDESIGN",
+          "location": "MAKERSPACESTUDIO:"
+        },
+        "event_probability": 0.0239470456149404,
+        "predicted_event": false
+      }
+    ]
+  },
+  {
+    "counts": {
+      "title": 0,
+      "date": 4,
+      "start_time": 4,
+      "location": 1,
+      "free": 4,
+      "all_five": 0,
+      "eligible": 3,
+      "ready": 0,
+      "title_f1": 2.166666666666667,
+      "location_f1": 2.2,
+      "gated_ready": 0,
+      "events": 4,
+      "scope": {
+        "tp": 3,
+        "tn": 5,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    "predictions": [
+      {
+        "file": "Data/IMG_2655.HEIC",
+        "group": "g2655",
+        "kind": "other",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "CLASS OF2027 YOURSPOTISRESERVED! illio yearbook",
+          "location": "STUDIOS"
+        },
+        "event_probability": 0.22607480438858588,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2662.HEIC",
+        "group": "g2662",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "17:30",
+          "free": "none",
+          "title": "keuomorphic",
+          "location": "CUC Fablab"
+        },
+        "event_probability": 0.49315742217861547,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2663.HEIC",
+        "group": "g2663",
+        "kind": "other",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "Do you Drink Alcohol? Join an Alcohol Research Lab Study！ ALCOHOL RESEARCH LAB",
+          "location": "ALCOHOL RESEARCH LAB"
+        },
+        "event_probability": 0.3538353945815153,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2674.HEIC",
+        "group": "g2674",
+        "kind": "event",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "i Help",
+          "location": "none"
+        },
+        "event_probability": 0.016383782676466917,
+        "predicted_event": false,
+        "actual": {
+          "title": "iHelp",
+          "date": "none",
+          "start_time": "none",
+          "location": "none",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": true,
+          "free": true,
+          "all_five": false,
+          "eligible": false,
+          "ready": false,
+          "title_f1": 0.0,
+          "location_f1": 1.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2681.HEIC",
+        "group": "g2681",
+        "kind": "recurring",
+        "prediction": {
+          "date": "2027-01-19",
+          "start_time": "none",
+          "free": "none",
+          "title": "none",
+          "location": "Online"
+        },
+        "event_probability": 0.014097847006004532,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2685.HEIC",
+        "group": "g2685",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-04",
+          "start_time": "09:00",
+          "free": "none",
+          "title": "Game Studies and Desigh Student showcase",
+          "location": "4th Floor,Room 4045"
+        },
+        "event_probability": 0.5242371056149898,
+        "predicted_event": true,
+        "actual": {
+          "title": "Game Studies and Design Student Showcase",
+          "date": "2026-12-04",
+          "start_time": "09:00",
+          "location": "614 E Daniel St 4th Floor Room 4045",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 0.8333333333333334,
+          "location_f1": 0.6666666666666666,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2693.PNG",
+        "group": "g2685",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-04",
+          "start_time": "09:00",
+          "free": "none",
+          "title": "Game Studies& Design Fall",
+          "location": "614E.Daniel Street 4thfloorMPR（Room 4045)"
+        },
+        "event_probability": 0.5179146470954885,
+        "predicted_event": true,
+        "actual": {
+          "title": "Fall 2026 Game Studies and Design Showcase",
+          "date": "2026-12-04",
+          "start_time": "09:00",
+          "location": "614 E Daniel Street 4th floor MPR Room 4045",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 0.8333333333333334,
+          "location_f1": 0.5333333333333333,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2698.PNG",
+        "group": "g2698",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-22",
+          "start_time": "18:00",
+          "free": "none",
+          "title": "GATAN. Tournament",
+          "location": "none"
+        },
+        "event_probability": 0.5583657708340306,
+        "predicted_event": true,
+        "actual": {
+          "title": "Catan Tournament",
+          "date": "2026-12-22",
+          "start_time": "18:00",
+          "location": "Snakes & Lattes Chicago",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 0.5,
+          "location_f1": 0.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2726.HEIC",
+        "group": "g2726",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "12:00",
+          "free": "none",
+          "title": "JAPAN'S MEDIA MIX\"",
+          "location": "219 DAVID KINLEY HALL"
+        },
+        "event_probability": 0.11733631477447481,
+        "predicted_event": false
+      }
+    ]
+  },
+  {
+    "counts": {
+      "title": 0,
+      "date": 4,
+      "start_time": 4,
+      "location": 2,
+      "free": 4,
+      "all_five": 0,
+      "eligible": 2,
+      "ready": 1,
+      "title_f1": 0.935064935064935,
+      "location_f1": 2.625,
+      "gated_ready": 1,
+      "events": 4,
+      "scope": {
+        "tp": 2,
+        "tn": 4,
+        "fp": 1,
+        "fn": 2
+      }
+    },
+    "predictions": [
+      {
+        "file": "Data/IMG_2668.HEIC",
+        "group": "g2668",
+        "kind": "event",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "THE WARDEN'S OFFICE A SOCIAL JUSTICE ESCAPE ROOM EXPERIENCE",
+          "location": "The University YMCA | EJP Office 1001S.Wright Street,Champaign,IL 61820"
+        },
+        "event_probability": 0.01815479653489514,
+        "predicted_event": false,
+        "actual": {
+          "title": "The Warden's Office",
+          "date": "none",
+          "start_time": "none",
+          "location": "The University YMCA EJP Office",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": false,
+          "ready": false,
+          "title_f1": 0.5714285714285714,
+          "location_f1": 0.625,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2671.HEIC",
+        "group": "g2671",
+        "kind": "other",
+        "prediction": {
+          "date": "none",
+          "start_time": "22:00",
+          "free": "none",
+          "title": "Literatures & Languages Library",
+          "location": "200-225 Main Library"
+        },
+        "event_probability": 0.13622465986701462,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2679.HEIC",
+        "group": "g2679",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "10:00",
+          "free": "none",
+          "title": "INTERDISCIPLINARY Hearing",
+          "location": "ARMORY FREE THEATRE"
+        },
+        "event_probability": 0.06934031240435856,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2691.PNG",
+        "group": "g2691",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "free": "none",
+          "title": "i LiNTES Ointer @onderland FRI DEC",
+          "location": "Free Rec Room Play"
+        },
+        "event_probability": 0.8998244399458875,
+        "predicted_event": true,
+        "actual": {
+          "title": "Illinites Winter Wonderland",
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "location": "The Underground",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 0.0,
+          "location_f1": 0.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2702.PNG",
+        "group": "g2702",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-03",
+          "start_time": "18:00",
+          "free": "none",
+          "title": "TRANSFORM Uinter SOCIAL Cookie Decorating & Holiday Games",
+          "location": "David Kinley Hall Room 113"
+        },
+        "event_probability": 0.9322158650529021,
+        "predicted_event": true,
+        "actual": {
+          "title": "Transform Winter Social",
+          "date": "2026-12-03",
+          "start_time": "18:00",
+          "location": "David Kinley Hall Room 113",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": true,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": true,
+          "title_f1": 0.36363636363636365,
+          "location_f1": 1.0,
+          "gated_ready": true
+        }
+      },
+      {
+        "file": "Data/IMG_2712.PNG",
+        "group": "g2712",
+        "kind": "multiple",
+        "prediction": {
+          "date": "2026-12-05",
+          "start_time": "10:00",
+          "free": "none",
+          "title": "HOLIDAY POPUP MARKET",
+          "location": "valor dunwoody cafe"
+        },
+        "event_probability": 0.9302678097752888,
+        "predicted_event": true
+      },
+      {
+        "file": "Data/IMG_2719.HEIC",
+        "group": "g2719",
+        "kind": "event",
+        "prediction": {
+          "date": "2027-02-05",
+          "start_time": "none",
+          "free": "none",
+          "title": "UIo",
+          "location": "illinois Conference Center"
+        },
+        "event_probability": 0.4167585902620034,
+        "predicted_event": false,
+        "actual": {
+          "title": "UI-Con 2027",
+          "date": "2027-02-05",
+          "start_time": "none",
+          "location": "Illinois Conference Center",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": true,
+          "free": true,
+          "all_five": false,
+          "eligible": false,
+          "ready": false,
+          "title_f1": 0.0,
+          "location_f1": 1.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2721.HEIC",
+        "group": "g2679",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "10:00",
+          "free": "none",
+          "title": "INTERDISCIPLINARY",
+          "location": "FAA 450"
+        },
+        "event_probability": 0.04378549880477575,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2725.HEIC",
+        "group": "g2725",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "09:00",
+          "free": "none",
+          "title": "CONCEPT ART FOR VIDEO GAMES",
+          "location": "1047 SIDNEYLU MECH ENGR BLDG"
+        },
+        "event_probability": 0.055839234854108875,
+        "predicted_event": false
+      }
+    ]
+  },
+  {
+    "counts": {
+      "title": 1,
+      "date": 3,
+      "start_time": 3,
+      "location": 1,
+      "free": 3,
+      "all_five": 0,
+      "eligible": 2,
+      "ready": 1,
+      "title_f1": 1.4,
+      "location_f1": 1.6666666666666665,
+      "gated_ready": 0,
+      "events": 3,
+      "scope": {
+        "tp": 2,
+        "tn": 3,
+        "fp": 2,
+        "fn": 1
+      }
+    },
+    "predictions": [
+      {
+        "file": "Data/IMG_2656.HEIC",
+        "group": "g2656",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "ENGL 4SS: TERRY PRATCHETT'S DISCWORLD",
+          "location": "none"
+        },
+        "event_probability": 0.14423495714880816,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2666.HEIC",
+        "group": "g2666",
+        "kind": "other",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "none",
+          "location": "THE FUTURE"
+        },
+        "event_probability": 0.4508778020030489,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2672.HEIC",
+        "group": "g2672",
+        "kind": "recurring",
+        "prediction": {
+          "date": "2026-10-20",
+          "start_time": "none",
+          "free": "none",
+          "title": "SACREDSPACES OFINDIA",
+          "location": "none"
+        },
+        "event_probability": 0.9393098360237716,
+        "predicted_event": true
+      },
+      {
+        "file": "Data/IMG_2675.HEIC",
+        "group": "g2675",
+        "kind": "other",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "TIGKETSON SALE",
+          "location": "KRANNERT CENTER FOR THE PERFORMING ARTS"
+        },
+        "event_probability": 0.90046953857742,
+        "predicted_event": true
+      },
+      {
+        "file": "Data/IMG_2684.HEIC",
+        "group": "g2684",
+        "kind": "multiple",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "Join English Student Association",
+          "location": "· 12/2: Book Potluck (ENGL, Room 259) · 12/9: Cozy Storytime (ENGL, Room 259)"
+        },
+        "event_probability": 0.41719633919863164,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2696.PNG",
+        "group": "g2696",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-10",
+          "start_time": "none",
+          "free": "none",
+          "title": "Come relaxwith friends,enjoy free food, and take a breatherbefore",
+          "location": "4100LMEB"
+        },
+        "event_probability": 0.9773189501581933,
+        "predicted_event": true,
+        "actual": {
+          "title": "James Scholar End-of-Semester Event",
+          "date": "2026-12-10",
+          "start_time": "none",
+          "location": "4100 LMEB",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": false,
+          "ready": false,
+          "title_f1": 0.0,
+          "location_f1": 0.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2699.PNG",
+        "group": "g2699",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-06",
+          "start_time": "10:00",
+          "free": "none",
+          "title": "WINTER MARKET",
+          "location": "ILLINI UNION"
+        },
+        "event_probability": 0.7747062497946813,
+        "predicted_event": true,
+        "actual": {
+          "title": "Winter Market",
+          "date": "2026-12-06",
+          "start_time": "10:00",
+          "location": "Illini Union I-Rooms",
+          "free": "none"
+        },
+        "scores": {
+          "title": true,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 1.0,
+          "location_f1": 0.6666666666666666,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2701.PNG",
+        "group": "g2701",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-04",
+          "start_time": "12:00",
+          "free": "none",
+          "title": "COMING SOON: FINISH FRIDAY This Friday, December th",
+          "location": "Grainger Commons 233/235"
+        },
+        "event_probability": 0.48102008980512284,
+        "predicted_event": false,
+        "actual": {
+          "title": "Friday Finish",
+          "date": "2026-12-04",
+          "start_time": "12:00",
+          "location": "Grainger Commons 233/235",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": true,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": true,
+          "title_f1": 0.4,
+          "location_f1": 1.0,
+          "gated_ready": false
+        }
+      }
+    ]
+  },
+  {
+    "counts": {
+      "title": 1,
+      "date": 3,
+      "start_time": 3,
+      "location": 1,
+      "free": 3,
+      "all_five": 0,
+      "eligible": 2,
+      "ready": 0,
+      "title_f1": 2.3,
+      "location_f1": 1.0,
+      "gated_ready": 0,
+      "events": 3,
+      "scope": {
+        "tp": 3,
+        "tn": 4,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    "predictions": [
+      {
+        "file": "Data/IMG_2659.HEIC",
+        "group": "g2659",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-05",
+          "start_time": "none",
+          "free": "none",
+          "title": "DANCE SHOWCASE",
+          "location": "THE CITY CENTER"
+        },
+        "event_probability": 0.7733755035037794,
+        "predicted_event": true,
+        "actual": {
+          "title": "Urbanite Dance Showcase",
+          "date": "2026-12-05",
+          "start_time": "none",
+          "location": "The City Center",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": true,
+          "free": true,
+          "all_five": false,
+          "eligible": false,
+          "ready": false,
+          "title_f1": 0.8,
+          "location_f1": 1.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2664.HEIC",
+        "group": "g2664",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "none",
+          "free": "none",
+          "title": "mythology",
+          "location": "Online"
+        },
+        "event_probability": 0.016977287809519667,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2669.HEIC",
+        "group": "g2669",
+        "kind": "other",
+        "prediction": {
+          "date": "2026-10-23",
+          "start_time": "none",
+          "free": "none",
+          "title": "showcase your creativity? Submit art for NTFC's magine Solidarity",
+          "location": "none"
+        },
+        "event_probability": 0.8513296833413606,
+        "predicted_event": true
+      },
+      {
+        "file": "Data/IMG_2686.HEIC",
+        "group": "g2686",
+        "kind": "multiple",
+        "prediction": {
+          "date": "2026-10-22",
+          "start_time": "19:30",
+          "free": "none",
+          "title": "Buing Dance Lessons",
+          "location": "llini Union 103 llini Union 103"
+        },
+        "event_probability": 0.48947079243156627,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2688.HEIC",
+        "group": "g2688",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "09:30",
+          "free": "none",
+          "title": "SYSTEMSTHINKING is essential in every field.",
+          "location": "Siebel Centerfor Design,Room 1000"
+        },
+        "event_probability": 0.0010014252473434509,
+        "predicted_event": false
+      },
+      {
+        "file": "Data/IMG_2694.PNG",
+        "group": "g2694",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "free": "none",
+          "title": "Competition",
+          "location": "ENGINEERINGHALL1O6B1"
+        },
+        "event_probability": 0.9075882321616354,
+        "predicted_event": true,
+        "actual": {
+          "title": "Charcuterie Board Competition",
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "location": "Engineering Hall 106B1",
+          "free": "none"
+        },
+        "scores": {
+          "title": false,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 0.5,
+          "location_f1": 0.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2708.PNG",
+        "group": "g2708",
+        "kind": "event",
+        "prediction": {
+          "date": "2026-12-06",
+          "start_time": "18:00",
+          "free": "none",
+          "title": "Woofapawlooza",
+          "location": "2NDFLOOROFTHELIBRARY"
+        },
+        "event_probability": 0.8876612359143219,
+        "predicted_event": true,
+        "actual": {
+          "title": "Woofapawlooza",
+          "date": "2026-12-06",
+          "start_time": "18:00",
+          "location": "2nd Floor of the Library",
+          "free": "none"
+        },
+        "scores": {
+          "title": true,
+          "date": true,
+          "start_time": true,
+          "location": false,
+          "free": true,
+          "all_five": false,
+          "eligible": true,
+          "ready": false,
+          "title_f1": 1.0,
+          "location_f1": 0.0,
+          "gated_ready": false
+        }
+      },
+      {
+        "file": "Data/IMG_2728.HEIC",
+        "group": "g2728",
+        "kind": "recurring",
+        "prediction": {
+          "date": "none",
+          "start_time": "11:00",
+          "free": "none",
+          "title": "20 GAME DESIGN: WEB / MOBILE",
+          "location": "60 SIEBEL CENTER FOR DESIGN"
+        },
+        "event_probability": 0.005234504371869789,
+        "predicted_event": false
+      }
+    ]
+  }
+]

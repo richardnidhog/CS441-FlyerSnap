@@ -1,0 +1,204 @@
+{
+  "files": {
+    "dataset.py": "2885076ccf28c07a30ed9742c0de47481511c69ae3b672bac3519f6b5852f0fa",
+    "extractor.py": "a97b32a9365f90b6c5db5e5f194d6c8c0d2baf4ad90323c73353ce5a247a1d32",
+    "experiment.py": "47a2b6bd26b0b4f60c911fda6a27124be0052d792f7bd9865b4fb38446415b76",
+    "prepare.py": "e42c0e27ff97dd12d5599fbd17149a64947f9018aad9836c0d86dfe1816730d1",
+    "tess.py": "bb6693f5bc1cb4dc6390e44ad94b0c80f8d00df4cc2e33a09959e28327c15709",
+    "requirements.txt": "28ff21152be51741cd4dab323290a52a8d835872436eaed20e45bd939171b599",
+    "predict.py": "cd920a38369965e216af303988b3dfc0922dc935135a5921411255dbd2dc2b5a",
+    "test_pipeline.py": "690e046cfb9bb11c8e57cfca494b9bf59612bee68d1c3461ffc9039d71dd41e3",
+    "crosscheck.py": "318ec7b2cc31944d5ba35df8fedf41825fb85d771b28668c555d88e8776c7c03",
+    "progress.py": "4c54ea3273f4d4e05a60cf4b8f20d23f736817707f63f9a08d192468c58c89d4",
+    "annotations.csv": "f24d4dce69ac63d968b604b4c9f946d6ae086382c093d8cac3fc09e1bc715d06"
+  },
+  "ocr": {
+    "rapid": "e571e21819e45adb3236f9602c1a1eb5a38626c196713167a2da65bc56b972e8",
+    "tess": "20368e14d2218dee74ddaa84d0feb9482e3acee878135bcbe0e08f7bf749bd5e"
+  },
+  "models": {
+    "tess": {
+      "C": 10.0,
+      "support": {
+        "location": 33,
+        "title": 48,
+        "other": 1072
+      },
+      "validation": {
+        "title": 2,
+        "date": 6,
+        "start_time": 6,
+        "location": 1,
+        "free": 6,
+        "all_five": 1,
+        "eligible": 5,
+        "ready": 1,
+        "title_f1": 2.8444444444444446,
+        "location_f1": 3.1333333333333333,
+        "gated_ready": 1,
+        "events": 6,
+        "scope": {
+          "tp": 6,
+          "tn": 6,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "trials": {
+        "0.1": {
+          "title": 1,
+          "date": 6,
+          "start_time": 6,
+          "location": 1,
+          "free": 6,
+          "all_five": 1,
+          "eligible": 5,
+          "ready": 1,
+          "title_f1": 2.75,
+          "location_f1": 3.0666666666666664,
+          "gated_ready": 1,
+          "events": 6,
+          "scope": {
+            "tp": 6,
+            "tn": 5,
+            "fp": 2,
+            "fn": 0
+          }
+        },
+        "1.0": {
+          "title": 1,
+          "date": 6,
+          "start_time": 6,
+          "location": 1,
+          "free": 6,
+          "all_five": 1,
+          "eligible": 5,
+          "ready": 1,
+          "title_f1": 2.0666666666666664,
+          "location_f1": 3.1333333333333333,
+          "gated_ready": 1,
+          "events": 6,
+          "scope": {
+            "tp": 6,
+            "tn": 5,
+            "fp": 2,
+            "fn": 0
+          }
+        },
+        "10.0": {
+          "title": 2,
+          "date": 6,
+          "start_time": 6,
+          "location": 1,
+          "free": 6,
+          "all_five": 1,
+          "eligible": 5,
+          "ready": 1,
+          "title_f1": 2.8444444444444446,
+          "location_f1": 3.1333333333333333,
+          "gated_ready": 1,
+          "events": 6,
+          "scope": {
+            "tp": 6,
+            "tn": 6,
+            "fp": 1,
+            "fn": 0
+          }
+        }
+      },
+      "sha256": "77cff45d643dc9ef97d264ba286594594ec809f40c6cfb159f259ffdeb31620b"
+    },
+    "rapid": {
+      "C": 10.0,
+      "support": {
+        "location": 43,
+        "title": 68,
+        "other": 625
+      },
+      "validation": {
+        "title": 1,
+        "date": 6,
+        "start_time": 6,
+        "location": 5,
+        "free": 6,
+        "all_five": 1,
+        "eligible": 5,
+        "ready": 4,
+        "title_f1": 4.32983682983683,
+        "location_f1": 5.0,
+        "gated_ready": 4,
+        "events": 6,
+        "scope": {
+          "tp": 6,
+          "tn": 7,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "trials": {
+        "0.1": {
+          "title": 0,
+          "date": 6,
+          "start_time": 6,
+          "location": 4,
+          "free": 6,
+          "all_five": 0,
+          "eligible": 5,
+          "ready": 4,
+          "title_f1": 2.6563943303073736,
+          "location_f1": 4.0,
+          "gated_ready": 4,
+          "events": 6,
+          "scope": {
+            "tp": 6,
+            "tn": 6,
+            "fp": 1,
+            "fn": 0
+          }
+        },
+        "1.0": {
+          "title": 1,
+          "date": 6,
+          "start_time": 6,
+          "location": 4,
+          "free": 6,
+          "all_five": 1,
+          "eligible": 5,
+          "ready": 4,
+          "title_f1": 4.097952771865815,
+          "location_f1": 4.0,
+          "gated_ready": 4,
+          "events": 6,
+          "scope": {
+            "tp": 6,
+            "tn": 6,
+            "fp": 1,
+            "fn": 0
+          }
+        },
+        "10.0": {
+          "title": 1,
+          "date": 6,
+          "start_time": 6,
+          "location": 5,
+          "free": 6,
+          "all_five": 1,
+          "eligible": 5,
+          "ready": 4,
+          "title_f1": 4.32983682983683,
+          "location_f1": 5.0,
+          "gated_ready": 4,
+          "events": 6,
+          "scope": {
+            "tp": 6,
+            "tn": 7,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      },
+      "sha256": "be8b406f03dfd693ee001b1b42a085b3e1fce36273fabb1cc183468e89912561"
+    }
+  },
+  "winner": "rapid"
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="936" viewBox="0 0 720 936">
+<defs>
+ <path id="spark" d="M0-45Q4-4 35 0Q4 4 0 45Q-4 4-35 0Q-4-4 0-45"/>
+ <path id="note" d="M-3 0v-65l54-13v65h-6v-46L3-49V0Z M3 0c0 14-30 24-34 11S-4-11 3-4ZM51-13c-1 15-30 23-33 11S44-23 51-17Z"/>
+ <pattern id="checks" width="52" height="48" patternUnits="userSpaceOnUse"><path fill="#fff2ce" d="M0 0h26v24H0ZM26 24h26v24H26Z"/></pattern>
+</defs>
+<path fill="#233ec3" d="M0 0h720v936H0Z"/>
+<path fill="url(#checks)" d="M0 0h720v24H0Z"/>
+<g fill="#fff4d4" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">
+ <text x="360" y="175" font-size="178" letter-spacing="12">JAZZ</text>
+ <text x="360" y="309" font-size="153" letter-spacing="8">NIGHT</text>
+</g>
+<g fill="#ff8665">
+ <use href="#spark" transform="translate(75 452) scale(1.5)"/>
+ <use href="#spark" transform="translate(565 596) scale(1.2)"/>
+ <use href="#spark" transform="translate(647 404) scale(.66)"/>
+ <use href="#spark" transform="translate(361 429) scale(.62)"/>
+</g>
+<g fill="#fff4d4">
+ <use href="#note" transform="translate(169 508) rotate(-15) scale(1.24)"/>
+ <use href="#note" transform="translate(454 471) rotate(20)"/>
+ <use href="#spark" transform="translate(289 484) scale(.73)"/>
+ <use href="#spark" transform="translate(110 600) scale(.57)"/>
+ <use href="#spark" transform="translate(649 538)"/>
+</g>
+<g transform="translate(30 -18) rotate(13 320 550)">
+ <path d="M538 322q-52 0-67 42L387 612c-28 82-142 66-144-22" fill="none" stroke="#ffca3b" stroke-width="66"/>
+ <path d="M522 321q16-10 45 5l21 12" stroke="#fff4d4" stroke-width="22" fill="none"/>
+ <path d="M575 333l51 29" stroke="#111d4f" stroke-width="23"/>
+ <path d="M180 577q46 49 34 65l63-5q-5-48 19-82Z" fill="#ffca3b"/>
+ <ellipse cx="231" cy="568" rx="97" ry="34" transform="rotate(-15 231 568)" fill="#ffca3b"/>
+ <ellipse cx="231" cy="568" rx="79" ry="22" transform="rotate(-15 231 568)" fill="#121e56"/>
+ <path d="M455 363 381 585q-18 60-64 63" fill="none" stroke="#fff1ad" stroke-width="7"/>
+ <path d="M461 428l-39 115" stroke="#151e50" stroke-width="5"/>
+ <g fill="#131d4c"><circle cx="458" cy="435" r="13"/><circle cx="444" cy="478" r="13"/><circle cx="430" cy="521" r="13"/></g>
+</g>
+<path fill="#fff4d4" d="M0 701h720v235H0Z"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" fill="#122057">
+ <text x="360" y="766" font-size="46">June 18, 2027</text>
+ <text x="360" y="818" font-size="40">6:30 PM</text>
+ <text x="360" y="868" font-size="42">Riverside Park</text>
+ <text x="360" y="916" font-size="30" fill="#233ec3">Free admission</text>
+</g></svg>

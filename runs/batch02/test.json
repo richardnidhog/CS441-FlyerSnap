@@ -1,0 +1,275 @@
+{
+  "selected": "fusion",
+  "models": {
+    "pilot_tess": {
+      "team_photos": {
+        "n": 5,
+        "title": 0,
+        "date": 2,
+        "start_time": 3,
+        "location": 2,
+        "free": 5,
+        "all_five": 0,
+        "eligible": 4,
+        "ready": 1,
+        "title_f1": 0.28398268398268395,
+        "location_f1": 0.6233766233766234,
+        "gated_ready": 1
+      },
+      "internet": {
+        "n": 15,
+        "title": 0,
+        "date": 9,
+        "start_time": 11,
+        "location": 1,
+        "free": 13,
+        "all_five": 0,
+        "eligible": 14,
+        "ready": 0,
+        "title_f1": 0.374987974987975,
+        "location_f1": 0.17944444444444443,
+        "gated_ready": 0
+      },
+      "combined": {
+        "n": 20,
+        "title": 0,
+        "date": 11,
+        "start_time": 14,
+        "location": 3,
+        "free": 18,
+        "all_five": 0,
+        "eligible": 18,
+        "ready": 1,
+        "title_f1": 0.35223665223665224,
+        "location_f1": 0.2904274891774892,
+        "gated_ready": 1
+      },
+      "scope": {
+        "tp": 18,
+        "tn": 1,
+        "fp": 2,
+        "fn": 2
+      }
+    },
+    "pilot_rapid": {
+      "team_photos": {
+        "n": 5,
+        "title": 2,
+        "date": 4,
+        "start_time": 4,
+        "location": 1,
+        "free": 5,
+        "all_five": 0,
+        "eligible": 4,
+        "ready": 0,
+        "title_f1": 0.6833333333333333,
+        "location_f1": 0.43434343434343436,
+        "gated_ready": 0
+      },
+      "internet": {
+        "n": 15,
+        "title": 3,
+        "date": 10,
+        "start_time": 13,
+        "location": 2,
+        "free": 13,
+        "all_five": 0,
+        "eligible": 14,
+        "ready": 0,
+        "title_f1": 0.5911111111111111,
+        "location_f1": 0.2859492685963274,
+        "gated_ready": 0
+      },
+      "combined": {
+        "n": 20,
+        "title": 5,
+        "date": 14,
+        "start_time": 17,
+        "location": 3,
+        "free": 18,
+        "all_five": 0,
+        "eligible": 18,
+        "ready": 0,
+        "title_f1": 0.6141666666666666,
+        "location_f1": 0.3230478100331041,
+        "gated_ready": 0
+      },
+      "scope": {
+        "tp": 17,
+        "tn": 0,
+        "fp": 3,
+        "fn": 3
+      }
+    },
+    "new_tess": {
+      "team_photos": {
+        "n": 5,
+        "title": 0,
+        "date": 2,
+        "start_time": 3,
+        "location": 1,
+        "free": 5,
+        "all_five": 0,
+        "eligible": 4,
+        "ready": 0,
+        "title_f1": 0.2476190476190476,
+        "location_f1": 0.42337662337662335,
+        "gated_ready": 0
+      },
+      "internet": {
+        "n": 15,
+        "title": 0,
+        "date": 9,
+        "start_time": 11,
+        "location": 0,
+        "free": 13,
+        "all_five": 0,
+        "eligible": 14,
+        "ready": 0,
+        "title_f1": 0.23392977392977393,
+        "location_f1": 0.13333333333333333,
+        "gated_ready": 0
+      },
+      "combined": {
+        "n": 20,
+        "title": 0,
+        "date": 11,
+        "start_time": 14,
+        "location": 1,
+        "free": 18,
+        "all_five": 0,
+        "eligible": 18,
+        "ready": 0,
+        "title_f1": 0.23735209235209234,
+        "location_f1": 0.20584415584415583,
+        "gated_ready": 0
+      },
+      "scope": {
+        "tp": 14,
+        "tn": 1,
+        "fp": 2,
+        "fn": 6
+      }
+    },
+    "new_rapid": {
+      "team_photos": {
+        "n": 5,
+        "title": 2,
+        "date": 4,
+        "start_time": 4,
+        "location": 1,
+        "free": 5,
+        "all_five": 0,
+        "eligible": 4,
+        "ready": 0,
+        "title_f1": 0.6833333333333333,
+        "location_f1": 0.43434343434343436,
+        "gated_ready": 0
+      },
+      "internet": {
+        "n": 15,
+        "title": 3,
+        "date": 10,
+        "start_time": 13,
+        "location": 2,
+        "free": 13,
+        "all_five": 0,
+        "eligible": 14,
+        "ready": 1,
+        "title_f1": 0.5677777777777778,
+        "location_f1": 0.33430438842203547,
+        "gated_ready": 1
+      },
+      "combined": {
+        "n": 20,
+        "title": 5,
+        "date": 14,
+        "start_time": 17,
+        "location": 3,
+        "free": 18,
+        "all_five": 0,
+        "eligible": 18,
+        "ready": 1,
+        "title_f1": 0.5966666666666667,
+        "location_f1": 0.3593141499023852,
+        "gated_ready": 1
+      },
+      "scope": {
+        "tp": 19,
+        "tn": 0,
+        "fp": 3,
+        "fn": 1
+      }
+    },
+    "new_fusion": {
+      "team_photos": {
+        "n": 5,
+        "title": 2,
+        "date": 4,
+        "start_time": 4,
+        "location": 1,
+        "free": 5,
+        "all_five": 0,
+        "eligible": 4,
+        "ready": 0,
+        "title_f1": 0.6833333333333333,
+        "location_f1": 0.681962481962482,
+        "gated_ready": 0
+      },
+      "internet": {
+        "n": 15,
+        "title": 3,
+        "date": 12,
+        "start_time": 14,
+        "location": 3,
+        "free": 13,
+        "all_five": 0,
+        "eligible": 14,
+        "ready": 1,
+        "title_f1": 0.5677777777777778,
+        "location_f1": 0.42424033941061806,
+        "gated_ready": 1
+      },
+      "combined": {
+        "n": 20,
+        "title": 5,
+        "date": 16,
+        "start_time": 18,
+        "location": 4,
+        "free": 18,
+        "all_five": 0,
+        "eligible": 18,
+        "ready": 1,
+        "title_f1": 0.5966666666666667,
+        "location_f1": 0.48867087504858403,
+        "gated_ready": 1
+      },
+      "scope": {
+        "tp": 19,
+        "tn": 0,
+        "fp": 3,
+        "fn": 1
+      }
+    }
+  },
+  "primary": {
+    "first": "pilot_rapid",
+    "second": "new_fusion",
+    "n": 20,
+    "both": 0,
+    "only_first": 0,
+    "only_second": 1,
+    "neither": 19,
+    "delta_pp": 5.0,
+    "p": 1.0
+  },
+  "ocr_comparison": {
+    "n": 20,
+    "both": 0,
+    "only_first": 0,
+    "only_second": 1,
+    "neither": 19,
+    "delta_pp": 5.0,
+    "p": 1.0
+  }
+}

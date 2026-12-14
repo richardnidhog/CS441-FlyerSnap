@@ -1,0 +1,454 @@
+{
+  "inputs": {
+    "files": {
+      "dataset.py": "94dac9b124646700f801df6f14b9b5a6997c7316e750ac97ee35d5ceabbfe91d",
+      "extractor.py": "a97b32a9365f90b6c5db5e5f194d6c8c0d2baf4ad90323c73353ce5a247a1d32",
+      "experiment.py": "98fba893499223f644713f8727c2e9c2dc28b4cdfa3397984a72c302e4d60985",
+      "prepare.py": "e42c0e27ff97dd12d5599fbd17149a64947f9018aad9836c0d86dfe1816730d1",
+      "tess.py": "bb6693f5bc1cb4dc6390e44ad94b0c80f8d00df4cc2e33a09959e28327c15709",
+      "requirements.txt": "28ff21152be51741cd4dab323290a52a8d835872436eaed20e45bd939171b599",
+      "predict.py": "8b6d87bffa3f07d3889cbeb6a2b7bbe4d4e2f147cc03faedb1f8435de9cf205a",
+      "test_pipeline.py": "690e046cfb9bb11c8e57cfca494b9bf59612bee68d1c3461ffc9039d71dd41e3",
+      "crosscheck.py": "318ec7b2cc31944d5ba35df8fedf41825fb85d771b28668c555d88e8776c7c03",
+      "progress.py": "cdd0d1d40db2b1de09ab252c4a253e2fd8d2e6517683fe3d49eaa5d7aaaaa001",
+      "annotations.csv": "a5431773ac605b6edc277cfa6a6f3fb6b1e10a23d953765d43e834139f96f9db",
+      "batch02.csv": "610f001231e99ac192d653e7992882407c9b02f3dc87becfc74389decc452466",
+      "batch02.py": "f1c8884b5b2302e6858029bda8aecec8989f5aaaa533251a695c50d157536674",
+      "event_reviews.json": "16f8c92dfb1e11c582618a44b8c9c8c1be8c82248725fc3829f3a41fd8cbca8c",
+      "reviewed.py": "338d77a1aef0e4ea7c47e7d1a3f37f7f27ed2a783085a7a7353ea4a9617eb6c9",
+      "venue_spans.csv": "b9891d73c1f81596efae6790b52c9946578c351a59c9d45536529ed49a5e8eb2",
+      "refine.py": "8203c3d475d37427f64409835a581a2cac19917613a875ff2fba69649fa22c77",
+      "venue.py": "45edad5131b346b06cebc3e27a859b83481a0b2355e7bf305ea0e7a0491a12f2",
+      "stage2.py": "f24055183c15e561fef597abc7cef4b8eecdba8ccb40821994d3e37d13196ed4",
+      "runs/batch02/manifest.json": "1e900ae95863a254432bf0176ff8adf99c4d5cb28945a69b3c08c36cdac6257e"
+    },
+    "ocr": {
+      "rapid": "3924c1423df9a7e711cc8dddff3d81ab0c2ea653edeedee4a1f48b2b45a0bfc7",
+      "tess": "1cf6be415f0a086e8e668dbbd6136b610fdafe2f96d635a1ca10d4f254bb166e"
+    }
+  },
+  "winner": "fusion",
+  "selected": "combined",
+  "models": {
+    "fusion": {
+      "sha256": "90884860c1b100af9578900c96aea26b353a6ca2b8971dc5bad93d20ac6d16cd"
+    }
+  },
+  "folds": [
+    {
+      "baseline": {
+        "events": 13,
+        "date": 9,
+        "start": 10,
+        "venue": 5,
+        "ready": 3,
+        "explicit_room": 4,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout": {
+        "events": 13,
+        "date": 9,
+        "start": 10,
+        "venue": 7,
+        "ready": 5,
+        "explicit_room": 4,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_sponsors": {
+        "events": 13,
+        "date": 9,
+        "start": 10,
+        "venue": 7,
+        "ready": 5,
+        "explicit_room": 4,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_rooms": {
+        "events": 13,
+        "date": 9,
+        "start": 10,
+        "venue": 8,
+        "ready": 6,
+        "explicit_room": 4,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "combined": {
+        "events": 13,
+        "date": 9,
+        "start": 10,
+        "venue": 8,
+        "ready": 6,
+        "explicit_room": 4,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      }
+    },
+    {
+      "baseline": {
+        "events": 13,
+        "date": 11,
+        "start": 12,
+        "venue": 6,
+        "ready": 5,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout": {
+        "events": 13,
+        "date": 11,
+        "start": 12,
+        "venue": 6,
+        "ready": 5,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_sponsors": {
+        "events": 13,
+        "date": 11,
+        "start": 12,
+        "venue": 6,
+        "ready": 5,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_rooms": {
+        "events": 13,
+        "date": 11,
+        "start": 12,
+        "venue": 6,
+        "ready": 5,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "combined": {
+        "events": 13,
+        "date": 11,
+        "start": 12,
+        "venue": 6,
+        "ready": 5,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      }
+    },
+    {
+      "baseline": {
+        "events": 13,
+        "date": 9,
+        "start": 9,
+        "venue": 4,
+        "ready": 1,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout": {
+        "events": 13,
+        "date": 9,
+        "start": 9,
+        "venue": 7,
+        "ready": 3,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_sponsors": {
+        "events": 13,
+        "date": 9,
+        "start": 9,
+        "venue": 7,
+        "ready": 3,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_rooms": {
+        "events": 13,
+        "date": 9,
+        "start": 9,
+        "venue": 7,
+        "ready": 3,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "combined": {
+        "events": 13,
+        "date": 9,
+        "start": 9,
+        "venue": 7,
+        "ready": 3,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      }
+    },
+    {
+      "baseline": {
+        "events": 12,
+        "date": 9,
+        "start": 12,
+        "venue": 4,
+        "ready": 2,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout": {
+        "events": 12,
+        "date": 9,
+        "start": 12,
+        "venue": 6,
+        "ready": 2,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_sponsors": {
+        "events": 12,
+        "date": 9,
+        "start": 12,
+        "venue": 6,
+        "ready": 2,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_rooms": {
+        "events": 12,
+        "date": 9,
+        "start": 12,
+        "venue": 7,
+        "ready": 3,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "combined": {
+        "events": 12,
+        "date": 9,
+        "start": 12,
+        "venue": 7,
+        "ready": 3,
+        "explicit_room": 1,
+        "missed_room": 0,
+        "extra_room": 0,
+        "invented_venue": 0
+      }
+    },
+    {
+      "baseline": {
+        "events": 12,
+        "date": 9,
+        "start": 10,
+        "venue": 3,
+        "ready": 3,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout": {
+        "events": 12,
+        "date": 9,
+        "start": 10,
+        "venue": 4,
+        "ready": 4,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_sponsors": {
+        "events": 12,
+        "date": 9,
+        "start": 10,
+        "venue": 5,
+        "ready": 5,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "layout_rooms": {
+        "events": 12,
+        "date": 9,
+        "start": 10,
+        "venue": 4,
+        "ready": 4,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      },
+      "combined": {
+        "events": 12,
+        "date": 9,
+        "start": 10,
+        "venue": 5,
+        "ready": 5,
+        "explicit_room": 1,
+        "missed_room": 1,
+        "extra_room": 0,
+        "invented_venue": 0
+      }
+    }
+  ],
+  "grouped": {
+    "baseline": {
+      "events": 63,
+      "date": 47,
+      "start": 53,
+      "venue": 22,
+      "ready": 14,
+      "explicit_room": 8,
+      "missed_room": 2,
+      "extra_room": 0,
+      "invented_venue": 0
+    },
+    "layout": {
+      "events": 63,
+      "date": 47,
+      "start": 53,
+      "venue": 30,
+      "ready": 19,
+      "explicit_room": 8,
+      "missed_room": 2,
+      "extra_room": 0,
+      "invented_venue": 0
+    },
+    "layout_sponsors": {
+      "events": 63,
+      "date": 47,
+      "start": 53,
+      "venue": 31,
+      "ready": 20,
+      "explicit_room": 8,
+      "missed_room": 2,
+      "extra_room": 0,
+      "invented_venue": 0
+    },
+    "layout_rooms": {
+      "events": 63,
+      "date": 47,
+      "start": 53,
+      "venue": 32,
+      "ready": 21,
+      "explicit_room": 8,
+      "missed_room": 2,
+      "extra_room": 0,
+      "invented_venue": 0
+    },
+    "combined": {
+      "events": 63,
+      "date": 47,
+      "start": 53,
+      "venue": 33,
+      "ready": 22,
+      "explicit_room": 8,
+      "missed_room": 2,
+      "extra_room": 0,
+      "invented_venue": 0
+    }
+  },
+  "validation": {
+    "baseline": {
+      "events": 16,
+      "date": 15,
+      "start": 16,
+      "venue": 12,
+      "ready": 10,
+      "explicit_room": 2,
+      "missed_room": 0,
+      "extra_room": 0,
+      "invented_venue": 0
+    },
+    "layout": {
+      "events": 16,
+      "date": 15,
+      "start": 16,
+      "venue": 14,
+      "ready": 11,
+      "explicit_room": 2,
+      "missed_room": 0,
+      "extra_room": 0,
+      "invented_venue": 0
+    },
+    "layout_sponsors": {
+      "events": 16,
+      "date": 15,
+      "start": 16,
+      "venue": 14,
+      "ready": 11,
+      "explicit_room": 2,
+      "missed_room": 0,
+      "extra_room": 0,
+      "invented_venue": 0
+    },
+    "layout_rooms": {
+      "events": 16,
+      "date": 15,
+      "start": 16,
+      "venue": 14,
+      "ready": 11,
+      "explicit_room": 2,
+      "missed_room": 0,
+      "extra_room": 0,
+      "invented_venue": 0
+    },
+    "combined": {
+      "events": 16,
+      "date": 15,
+      "start": 16,
+      "venue": 14,
+      "ready": 11,
+      "explicit_room": 2,
+      "missed_room": 0,
+      "extra_room": 0,
+      "invented_venue": 0
+    }
+  },
+  "roles": {
+    "other": 1451,
+    "building": 61,
+    "sponsor": 62,
+    "address": 20,
+    "room": 32
+  },
+  "images": {
+    "train": 94,
+    "val": 25
+  },
+  "seed": 441,
+  "regularization": {
+    "rapid": 1.0,
+    "tess": 0.1
+  }
+}

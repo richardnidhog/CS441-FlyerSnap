@@ -1,0 +1,230 @@
+{
+  "inputs": {
+    "files": {
+      "dataset.py": "94dac9b124646700f801df6f14b9b5a6997c7316e750ac97ee35d5ceabbfe91d",
+      "extractor.py": "a97b32a9365f90b6c5db5e5f194d6c8c0d2baf4ad90323c73353ce5a247a1d32",
+      "experiment.py": "98fba893499223f644713f8727c2e9c2dc28b4cdfa3397984a72c302e4d60985",
+      "prepare.py": "e42c0e27ff97dd12d5599fbd17149a64947f9018aad9836c0d86dfe1816730d1",
+      "tess.py": "bb6693f5bc1cb4dc6390e44ad94b0c80f8d00df4cc2e33a09959e28327c15709",
+      "requirements.txt": "28ff21152be51741cd4dab323290a52a8d835872436eaed20e45bd939171b599",
+      "predict.py": "b7787e4f1b28959c2fd717af9d2eac48942bc14c5a88c0f45140657aa6c8110b",
+      "test_pipeline.py": "690e046cfb9bb11c8e57cfca494b9bf59612bee68d1c3461ffc9039d71dd41e3",
+      "crosscheck.py": "318ec7b2cc31944d5ba35df8fedf41825fb85d771b28668c555d88e8776c7c03",
+      "progress.py": "4c54ea3273f4d4e05a60cf4b8f20d23f736817707f63f9a08d192468c58c89d4",
+      "annotations.csv": "a5431773ac605b6edc277cfa6a6f3fb6b1e10a23d953765d43e834139f96f9db",
+      "batch02.csv": "610f001231e99ac192d653e7992882407c9b02f3dc87becfc74389decc452466",
+      "batch02.py": "f1c8884b5b2302e6858029bda8aecec8989f5aaaa533251a695c50d157536674",
+      "refine.py": "8203c3d475d37427f64409835a581a2cac19917613a875ff2fba69649fa22c77",
+      "runs/pilot/manifest.json": "749475651fbbf2f134a7655bb5711d1811f1d286dabfef92f83ea44fbb624561"
+    },
+    "ocr": {
+      "rapid": "ef305536e9124f82974c9eaccd9f5c49b5afb4d93571312df0e3ffbc1beca4ad",
+      "tess": "42021be03e1184b4fdc41faf3ca8d8480a35ced97fb1528f4bbef1169ada8cbf"
+    }
+  },
+  "models": {
+    "tess": {
+      "C": 0.1,
+      "sha256": "1711e0cec61b20f8db556d1fa617e80eb9351529a1506f84ab391dc30bd8ca75",
+      "validation": {
+        "title": 4,
+        "date": 10,
+        "start_time": 10,
+        "location": 1,
+        "free": 15,
+        "all_five": 1,
+        "eligible": 14,
+        "ready": 1,
+        "title_f1": 7.443650793650794,
+        "location_f1": 6.066666666666666,
+        "gated_ready": 1,
+        "events": 16,
+        "scope": {
+          "tp": 16,
+          "tn": 7,
+          "fp": 2,
+          "fn": 0
+        }
+      },
+      "trials": {
+        "0.1": {
+          "title": 4,
+          "date": 10,
+          "start_time": 10,
+          "location": 1,
+          "free": 15,
+          "all_five": 1,
+          "eligible": 14,
+          "ready": 1,
+          "title_f1": 7.443650793650794,
+          "location_f1": 6.066666666666666,
+          "gated_ready": 1,
+          "events": 16,
+          "scope": {
+            "tp": 16,
+            "tn": 7,
+            "fp": 2,
+            "fn": 0
+          }
+        },
+        "1.0": {
+          "title": 3,
+          "date": 10,
+          "start_time": 10,
+          "location": 1,
+          "free": 15,
+          "all_five": 1,
+          "eligible": 14,
+          "ready": 1,
+          "title_f1": 6.426984126984127,
+          "location_f1": 5.2153846153846155,
+          "gated_ready": 0,
+          "events": 16,
+          "scope": {
+            "tp": 15,
+            "tn": 7,
+            "fp": 2,
+            "fn": 1
+          }
+        },
+        "10.0": {
+          "title": 4,
+          "date": 10,
+          "start_time": 10,
+          "location": 0,
+          "free": 15,
+          "all_five": 0,
+          "eligible": 14,
+          "ready": 0,
+          "title_f1": 6.37936507936508,
+          "location_f1": 3.6153846153846154,
+          "gated_ready": 0,
+          "events": 16,
+          "scope": {
+            "tp": 14,
+            "tn": 7,
+            "fp": 2,
+            "fn": 2
+          }
+        }
+      }
+    },
+    "rapid": {
+      "C": 1.0,
+      "sha256": "6be17d51d94d19fa2ae35d3ea54be40008d18d05603b0829e4bf6ee67218a02a",
+      "validation": {
+        "title": 2,
+        "date": 11,
+        "start_time": 13,
+        "location": 5,
+        "free": 15,
+        "all_five": 2,
+        "eligible": 14,
+        "ready": 5,
+        "title_f1": 6.508592132505176,
+        "location_f1": 6.823953823953824,
+        "gated_ready": 5,
+        "events": 16,
+        "scope": {
+          "tp": 15,
+          "tn": 7,
+          "fp": 2,
+          "fn": 1
+        }
+      },
+      "trials": {
+        "0.1": {
+          "title": 0,
+          "date": 11,
+          "start_time": 13,
+          "location": 5,
+          "free": 15,
+          "all_five": 0,
+          "eligible": 14,
+          "ready": 5,
+          "title_f1": 6.0050956290086726,
+          "location_f1": 6.823953823953824,
+          "gated_ready": 5,
+          "events": 16,
+          "scope": {
+            "tp": 13,
+            "tn": 6,
+            "fp": 3,
+            "fn": 3
+          }
+        },
+        "1.0": {
+          "title": 2,
+          "date": 11,
+          "start_time": 13,
+          "location": 5,
+          "free": 15,
+          "all_five": 2,
+          "eligible": 14,
+          "ready": 5,
+          "title_f1": 6.508592132505176,
+          "location_f1": 6.823953823953824,
+          "gated_ready": 5,
+          "events": 16,
+          "scope": {
+            "tp": 15,
+            "tn": 7,
+            "fp": 2,
+            "fn": 1
+          }
+        },
+        "10.0": {
+          "title": 2,
+          "date": 11,
+          "start_time": 13,
+          "location": 6,
+          "free": 15,
+          "all_five": 1,
+          "eligible": 14,
+          "ready": 5,
+          "title_f1": 7.446214896214896,
+          "location_f1": 7.238095238095238,
+          "gated_ready": 4,
+          "events": 16,
+          "scope": {
+            "tp": 13,
+            "tn": 8,
+            "fp": 1,
+            "fn": 3
+          }
+        }
+      }
+    },
+    "fusion": {
+      "C": 1.0,
+      "sha256": "e89d9f949376aee7e31c8604f18512fc6fa5cd02b845f8c48be10b8608550dd1",
+      "validation": {
+        "title": 2,
+        "date": 15,
+        "start_time": 16,
+        "location": 12,
+        "free": 15,
+        "all_five": 2,
+        "eligible": 14,
+        "ready": 10,
+        "title_f1": 6.508592132505176,
+        "location_f1": 13.277777777777779,
+        "gated_ready": 10,
+        "events": 16,
+        "scope": {
+          "tp": 15,
+          "tn": 7,
+          "fp": 2,
+          "fn": 1
+        }
+      },
+      "trials": {}
+    }
+  },
+  "counts": {
+    "train": 94,
+    "val": 25,
+    "test": 23
+  },
+  "winner": "fusion"
+}

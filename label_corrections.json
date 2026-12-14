@@ -1,0 +1,62 @@
+{
+  "frozen": {
+    "annotations.csv": "a5431773ac605b6edc277cfa6a6f3fb6b1e10a23d953765d43e834139f96f9db",
+    "batch02.csv": "610f001231e99ac192d653e7992882407c9b02f3dc87becfc74389decc452466"
+  },
+  "review": {
+    "date": "2026-12-13",
+    "from": "provisional",
+    "to": "verified",
+    "method": "Project owner confirmed manual review of all 162 rows, including exclusions, against original flyers without seeing model predictions. No second independent transcription claimed."
+  },
+  "corrections": [
+    {
+      "file": "Data/batch01/team_photos/IMG_2662.HEIC",
+      "split": "train",
+      "field": "title",
+      "old": "Skeuomorphic Club",
+      "new": "Skeuomorphics Club",
+      "evidence": "Poster reads Skeuomorphics Club."
+    },
+    {
+      "file": "Data/batch02/internet/IMG_2742.PNG",
+      "split": "test",
+      "field": "free",
+      "old": "none",
+      "new": "yes",
+      "evidence": "Poster reads: No donation required to participate - SHOP FOR FREE."
+    },
+    {
+      "file": "Data/batch02/internet/IMG_2742.PNG",
+      "split": "test",
+      "field": "note",
+      "old": "Free shopping does not specify admission",
+      "new": "Printed: No donation required to participate - SHOP FOR FREE",
+      "evidence": "Note records the printed admission wording."
+    },
+    {
+      "file": "Data/batch02/internet/IMG_2751.PNG",
+      "split": "val",
+      "field": "location",
+      "old": "212 N Madison",
+      "new": "L'il Hop 212 N Madison",
+      "evidence": "Poster reads: at L'il Hop ... 212 N. Madison."
+    },
+    {
+      "file": "Data/batch02/internet/IMG_2751.PNG",
+      "split": "val",
+      "field": "note",
+      "old": "",
+      "new": "Printed: at L'il Hop ... 212 N. Madison",
+      "evidence": "Note records the printed venue wording."
+    },
+    {
+      "file": "Data/batch02/internet/IMG_2752.PNG",
+      "split": "train",
+      "field": "location",
+      "old": "2108 Sidney Lu MEB",
+      "new": "2100 Sidney Lu MEB",
+      "evidence": "Both digits after 21 are the same slashed zero."
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+[
+  {
+    "tess": {
+      "title": 1,
+      "date": 7,
+      "start_time": 10,
+      "location": 2,
+      "free": 12,
+      "all_five": 0,
+      "eligible": 11,
+      "ready": 1,
+      "title_f1": 4.387842712842713,
+      "location_f1": 6.205357142857142,
+      "gated_ready": 1,
+      "events": 13,
+      "scope": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 2,
+        "fn": 4
+      }
+    },
+    "rapid": {
+      "title": 2,
+      "date": 9,
+      "start_time": 9,
+      "location": 5,
+      "free": 12,
+      "all_five": 0,
+      "eligible": 11,
+      "ready": 3,
+      "title_f1": 7.538961038961039,
+      "location_f1": 7.410025062656642,
+      "gated_ready": 3,
+      "events": 13,
+      "scope": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 2,
+        "fn": 4
+      }
+    },
+    "fusion": {
+      "title": 2,
+      "date": 9,
+      "start_time": 9,
+      "location": 5,
+      "free": 13,
+      "all_five": 0,
+      "eligible": 11,
+      "ready": 3,
+      "title_f1": 7.538961038961039,
+      "location_f1": 8.476984126984126,
+      "gated_ready": 3,
+      "events": 13,
+      "scope": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 2,
+        "fn": 4
+      }
+    }
+  },
+  {
+    "tess": {
+      "title": 3,
+      "date": 10,
+      "start_time": 6,
+      "location": 3,
+      "free": 12,
+      "all_five": 0,
+      "eligible": 11,
+      "ready": 1,
+      "title_f1": 6.882051282051282,
+      "location_f1": 6.7439839572192515,
+      "gated_ready": 1,
+      "events": 13,
+      "scope": {
+        "tp": 12,
+        "tn": 4,
+        "fp": 2,
+        "fn": 1
+      }
+    },
+    "rapid": {
+      "title": 0,
+      "date": 11,
+      "start_time": 11,
+      "location": 4,
+      "free": 12,
+      "all_five": 0,
+      "eligible": 11,
+      "ready": 4,
+      "title_f1": 6.6650793650793645,
+      "location_f1": 5.025,
+      "gated_ready": 4,
+      "events": 13,
+      "scope": {
+        "tp": 12,
+        "tn": 4,
+        "fp": 2,
+        "fn": 1
+      }
+    },
+    "fusion": {
+      "title": 0,
+      "date": 11,
+      "start_time": 12,
+      "location": 6,
+      "free": 13,
+      "all_five": 0,
+      "eligible": 11,
+      "ready": 5,
+      "title_f1": 6.6650793650793645,
+      "location_f1": 6.625,
+      "gated_ready": 5,
+      "events": 13,
+      "scope": {
+        "tp": 12,
+        "tn": 4,
+        "fp": 2,
+        "fn": 1
+      }
+    }
+  },
+  {
+    "tess": {
+      "title": 1,
+      "date": 6,
+      "start_time": 6,
+      "location": 2,
+      "free": 13,
+      "all_five": 0,
+      "eligible": 12,
+      "ready": 2,
+      "title_f1": 2.3166666666666664,
+      "location_f1": 4.991176470588235,
+      "gated_ready": 2,
+      "events": 13,
+      "scope": {
+        "tp": 12,
+        "tn": 5,
+        "fp": 1,
+        "fn": 1
+      }
+    },
+    "rapid": {
+      "title": 1,
+      "date": 9,
+      "start_time": 9,
+      "location": 4,
+      "free": 13,
+      "all_five": 0,
+      "eligible": 12,
+      "ready": 1,
+      "title_f1": 5.714285714285714,
+      "location_f1": 7.980952380952381,
+      "gated_ready": 1,
+      "events": 13,
+      "scope": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 2,
+        "fn": 4
+      }
+    },
+    "fusion": {
+      "title": 1,
+      "date": 9,
+      "start_time": 9,
+      "location": 4,
+      "free": 13,
+      "all_five": 0,
+      "eligible": 12,
+      "ready": 1,
+      "title_f1": 5.714285714285714,
+      "location_f1": 7.276190476190476,
+      "gated_ready": 1,
+      "events": 13,
+      "scope": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 2,
+        "fn": 4
+      }
+    }
+  },
+  {
+    "tess": {
+      "title": 0,
+      "date": 6,
+      "start_time": 7,
+      "location": 2,
+      "free": 12,
+      "all_five": 0,
+      "eligible": 9,
+      "ready": 0,
+      "title_f1": 1.7166666666666668,
+      "location_f1": 5.327741702741703,
+      "gated_ready": 0,
+      "events": 12,
+      "scope": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 3,
+        "fn": 3
+      }
+    },
+    "rapid": {
+      "title": 2,
+      "date": 8,
+      "start_time": 12,
+      "location": 3,
+      "free": 12,
+      "all_five": 0,
+      "eligible": 9,
+      "ready": 1,
+      "title_f1": 6.168162393162393,
+      "location_f1": 7.0375106564364875,
+      "gated_ready": 0,
+      "events": 12,
+      "scope": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 3,
+        "fn": 3
+      }
+    },
+    "fusion": {
+      "title": 2,
+      "date": 9,
+      "start_time": 12,
+      "location": 4,
+      "free": 12,
+      "all_five": 1,
+      "eligible": 9,
+      "ready": 2,
+      "title_f1": 6.168162393162393,
+      "location_f1": 8.037510656436488,
+      "gated_ready": 1,
+      "events": 12,
+      "scope": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 3,
+        "fn": 3
+      }
+    }
+  },
+  {
+    "tess": {
+      "title": 2,
+      "date": 4,
+      "start_time": 7,
+      "location": 1,
+      "free": 10,
+      "all_five": 0,
+      "eligible": 11,
+      "ready": 0,
+      "title_f1": 6.109920634920635,
+      "location_f1": 2.6666666666666665,
+      "gated_ready": 0,
+      "events": 12,
+      "scope": {
+        "tp": 8,
+        "tn": 4,
+        "fp": 2,
+        "fn": 4
+      }
+    },
+    "rapid": {
+      "title": 3,
+      "date": 9,
+      "start_time": 10,
+      "location": 2,
+      "free": 9,
+      "all_five": 0,
+      "eligible": 11,
+      "ready": 2,
+      "title_f1": 6.171428571428572,
+      "location_f1": 3.611111111111111,
+      "gated_ready": 2,
+      "events": 12,
+      "scope": {
+        "tp": 11,
+        "tn": 5,
+        "fp": 1,
+        "fn": 1
+      }
+    },
+    "fusion": {
+      "title": 3,
+      "date": 9,
+      "start_time": 10,
+      "location": 3,
+      "free": 12,
+      "all_five": 2,
+      "eligible": 11,
+      "ready": 3,
+      "title_f1": 6.171428571428572,
+      "location_f1": 4.611111111111111,
+      "gated_ready": 3,
+      "events": 12,
+      "scope": {
+        "tp": 11,
+        "tn": 5,
+        "fp": 1,
+        "fn": 1
+      }
+    }
+  }
+]
